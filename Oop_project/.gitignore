@@ -1,0 +1,43 @@
+# ==========================
+# Visual Studio Files
+# ==========================
+.vs/
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ==========================
+# Build Folders
+# ==========================
+x64/
+Debug/
+Release/
+bin/
+obj/
+
+# ==========================
+# Executables & Build Output
+# ==========================
+*.exe
+*.dll
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.exp
+
+# ==========================
+# Temporary Files
+# ==========================
+*.log
+*.tmp
+*.cache
+
+# ==========================
+# Text Records (Optional)
+# Uncomment if generated automatically
+# ==========================
+# records.txt
